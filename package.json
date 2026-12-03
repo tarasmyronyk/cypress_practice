@@ -1,0 +1,38 @@
+{
+  "name": "cypress_practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarasmyronyk/cypress_practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tarasmyronyk/cypress_practice/issues"
+  },
+  "homepage": "https://github.com/tarasmyronyk/cypress_practice#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "cypress": "^16.5.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-cypress": "^7.2.0",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3"
+  },
+  "allowScripts": {
+    "cypress@16.5.0": true
+  },
+  "lint-staged": {
+    "*.{js,mjs,cjs}": "eslint --fix"
+  }
+}
