@@ -24,7 +24,11 @@ export default [
       globals: {
         ...globals.browser,
         ...globals.node,
-        ...(pluginCypress.environments?.globals?.globals ?? {}),
+        ...globals.mocha,
+        cy: "readonly",
+        Cypress: "readonly",
+        expect: "readonly",
+        assert: "readonly",
       },
     },
     rules: {
